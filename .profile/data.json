@@ -1,5 +1,5 @@
 {
- "key": "ccc418bc",
+ "key": "8697539b",
  "stars": 59,
  "contributions": 473,
  "repos": 97,
@@ -138,9 +138,13 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
